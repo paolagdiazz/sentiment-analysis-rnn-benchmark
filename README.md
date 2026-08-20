@@ -31,7 +31,7 @@ This project benchmarks three neural network architectures on a multi-class sent
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/TU_USUARIO/sentiment-analysis-rnn-benchmark.git](https://github.com/paolagdiazz/sentiment-analysis-rnn-benchmark.git)
+   git clone https://github.com/paolagdiazz/sentiment-analysis-rnn-benchmark.git
    cd sentiment-analysis-rnn-benchmark
    ```
 
